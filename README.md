@@ -54,6 +54,10 @@ To use the city without them, add `?signs=0`.
 - Idea and direction by Alessandro Devigili, code written with Claude (Anthropic).
 - Fonts embedded in the page: [UnifrakturMaguntia](licenses/UnifrakturMaguntia-OFL.txt) and [IBM Plex Mono](licenses/IBMPlexMono-OFL.txt), both under the SIL Open Font License 1.1.
 
+## See also
+
+[BAIeaux](https://github.com/AleDevi/baieaux), an endless embroidery after the Bayeux Tapestry, made in the same way.
+
 ## License
 
 The code is released under the [GNU General Public License v3.0](LICENSE). The "My things with AI" logo and the project images are not covered by it.
